@@ -1,0 +1,24 @@
+oxide-cheat/
+├── README.md
+├── CMakeLists.txt
+├── .gitignore
+├── include/imgui/            (ImGui кладёшь сюда сам: imgui.h, imgui_impl_dx11.*, imgui_impl_win32.*)
+├── src/
+│   ├── main.cpp
+│   ├── sdk/
+│   │   ├── vec3.h
+│   │   ├── entity.h
+│   │   ├── player.h
+│   │   └── world.h
+│   ├── hooks/
+│   │   ├── present_hook.h
+│   │   └── present_hook.cpp
+│   ├── features/
+│   │   ├── config.h
+│   │   ├── esp.h / esp.cpp
+│   │   ├── aimbot.h / aimbot.cpp
+│   │   ├── speedhack.h / speedhack.cpp
+│   │   └── noclip.h / noclip.cpp
+│   └── ui/
+│       ├── menu.h
+│       └── menu.cpp
